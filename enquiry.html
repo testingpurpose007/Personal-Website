@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b2340">
+<title>Legal Enquiry | Khan Law Firm</title>
+<style>
+:root{color-scheme:light;--navy:#0b2340;--blue:#173e68;--gold:#c5a15d;--ink:#1b2b3d;--muted:#63748a;--bg:#fff;--surface:#fff;--pale:#f4f7fb;--line:#dfe6ef}
+html[data-theme="dark"]{color-scheme:dark;--navy:#dce8f7;--blue:#9fc4ed;--gold:#d8b66f;--ink:#e5edf7;--muted:#a9b8ca;--bg:#101923;--surface:#172433;--pale:#1b2a3b;--line:#314256}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,sans-serif}.wrap{max-width:900px;margin:auto;padding:0 22px}
+header{background:var(--surface);border-bottom:1px solid var(--line)}.nav{min-height:82px;display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{display:flex;gap:12px;align-items:center;text-decoration:none}.brand img{width:58px;height:58px;object-fit:contain}.brand b{font: bold 20px Georgia,serif;letter-spacing:.08em;color:var(--navy)}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.12em}.actions{display:flex;gap:7px;align-items:center}.actions button{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 9px;color:var(--ink);cursor:pointer}.actions button.active{background:var(--navy);color:var(--bg)}.hero{background:#0b2340;color:#fff;padding:44px 0}.hero h1{font:42px Georgia,serif;margin:0 0 8px}.hero p{color:#dce6f1;margin:0}.crumb{margin:20px 0;color:var(--muted);font-size:14px}.crumb a{color:var(--blue)}main{padding:26px 0 70px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px;box-shadow:0 12px 35px #102b5010}.intro{color:var(--muted);margin-top:0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:17px}.field.full{grid-column:1/-1}label{font-weight:700;color:var(--navy);font-size:14px}input,select,textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font:inherit}textarea{min-height:145px;resize:vertical}.hint{font-size:12px;color:var(--muted)}.check{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--muted);margin:8px 0 18px}.check input{width:auto;margin-top:5px}.submit{border:0;border-radius:7px;padding:13px 22px;background:linear-gradient(135deg,#f1d99f,#c59b50);color:#101d2d;font-weight:700;font-size:15px;cursor:pointer}.notice{margin-top:18px;padding:13px 15px;border-left:4px solid var(--gold);background:var(--pale);color:var(--muted);font-size:13px}.contact{margin-top:22px;color:var(--muted);font-size:14px}.contact a{color:var(--blue);font-weight:700}footer{background:#081b31;color:#e1e9f2;padding:25px 0;font-size:13px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.nav{flex-wrap:wrap;padding:10px 0}.brand img{width:46px;height:46px}.brand b{font-size:16px}.hero h1{font-size:34px}.panel{padding:19px}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html"><img src="assets/logo.png" alt="Khan Law Firm logo"><span><b>KHAN LAW FIRM</b><small>ADVOCATES &amp; LEGAL CONSULTANTS</small></span></a>
+<div class="actions"><button class="active" data-lang="en" onclick="setLang('en')">EN</button><button data-lang="bn" onclick="setLang('bn')">বাংলা</button><button data-lang="hi" onclick="setLang('hi')">हिन्दी</button><button onclick="toggleTheme()" id="themeBtn">☾ Dark</button></div></div></header>
+<section class="hero"><div class="wrap"><h1 data-t="title">Legal Enquiry</h1><p data-t="subtitle">Tell us briefly how we may assist you.</p></div></section>
+<main class="wrap"><div class="crumb"><a href="index.html" data-t="home">Home</a> / <span data-t="enquiry">Enquiry</span></div>
+<div class="panel"><p class="intro" data-t="intro">Please complete the form below. Our office can follow up using the contact details you provide.</p>
+<form id="enquiryForm">
+<div class="grid">
+<div class="field"><label for="name" data-t="name">Full name *</label><input id="name" name="name" autocomplete="name" required></div>
+<div class="field"><label for="phone" data-t="phone">Phone number *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+<div class="field"><label for="email" data-t="email">Email address</label><input id="email" name="email" type="email" autocomplete="email"></div>
+<div class="field"><label for="service" data-t="service">Type of legal enquiry *</label><select id="service" name="service" required><option value="" data-t="choose">Please select</option><option>Civil Law</option><option>Criminal Law</option><option>Family &amp; Matrimonial Law</option><option>Property &amp; Land Disputes</option><option>Cheque Bounce Cases (NI Act)</option><option>Bail &amp; Criminal Defence</option><option>Documentation &amp; Legal Drafting</option><option>Consumer Protection</option><option>Corporate &amp; Business Law</option><option>Other</option></select></div>
+<div class="field full"><label for="message" data-t="message">Brief description of your enquiry *</label><textarea id="message" name="message" required maxlength="3000" placeholder="Please do not include confidential or highly sensitive information."></textarea><span class="hint" data-t="hint">Please do not send original documents, passwords, financial details or highly sensitive personal information through this form.</span></div>
+</div>
+<label class="check"><input type="checkbox" id="consent" required><span data-t="consent">I agree that Khan Law Firm may use these details to respond to my enquiry. *</span></label>
+<button class="submit" type="submit" data-t="send">Send enquiry by email</button>
+<div class="notice" data-t="notice">This form opens your email application with the enquiry details prepared. It does not submit information to a website server. No advocate-client relationship is created by sending an enquiry.</div>
+</form>
+<div class="contact"><span data-t="call">Call:</span> <a href="tel:+917001452430">+91 70014 52430</a> &nbsp; · &nbsp; <a href="mailto:official.khanlawfirm@gmail.com">official.khanlawfirm@gmail.com</a></div>
+</div></main>
+<footer><div class="wrap">© Khan Law Firm · Purba Bardhaman, West Bengal, India</div></footer>
+<script>
+const words={
+en:{title:'Legal Enquiry',subtitle:'Tell us briefly how we may assist you.',home:'Home',enquiry:'Enquiry',intro:'Please complete the form below. Our office can follow up using the contact details you provide.',name:'Full name *',phone:'Phone number *',email:'Email address',service:'Type of legal enquiry *',choose:'Please select',message:'Brief description of your enquiry *',hint:'Please do not send original documents, passwords, financial details or highly sensitive personal information through this form.',consent:'I agree that Khan Law Firm may use these details to respond to my enquiry. *',send:'Send enquiry by email',notice:'This form opens your email application with the enquiry details prepared. It does not submit information to a website server. No advocate-client relationship is created by sending an enquiry.',call:'Call:',dark:'Dark',light:'Light',placeholder:'Please do not include confidential or highly sensitive information.'},
+bn:{title:'আইনি জিজ্ঞাসা',subtitle:'আমরা কীভাবে সহায়তা করতে পারি, সংক্ষেপে জানান।',home:'মূল পৃষ্ঠা',enquiry:'জিজ্ঞাসা',intro:'অনুগ্রহ করে নিচের ফর্মটি পূরণ করুন। আপনার দেওয়া যোগাযোগের তথ্য ব্যবহার করে আমাদের অফিস যোগাযোগ করতে পারে।',name:'পুরো নাম *',phone:'ফোন নম্বর *',email:'ইমেল ঠিকানা',service:'আইনি জিজ্ঞাসার ধরন *',choose:'নির্বাচন করুন',message:'আপনার জিজ্ঞাসার সংক্ষিপ্ত বিবরণ *',hint:'এই ফর্মে মূল নথি, পাসওয়ার্ড, আর্থিক তথ্য বা অত্যন্ত সংবেদনশীল ব্যক্তিগত তথ্য পাঠাবেন না।',consent:'আমি সম্মত যে খান ল’ ফার্ম আমার জিজ্ঞাসার উত্তর দিতে এই তথ্য ব্যবহার করতে পারে। *',send:'ইমেলের মাধ্যমে জিজ্ঞাসা পাঠান',notice:'এই ফর্মটি আপনার ইমেল অ্যাপ খুলে জিজ্ঞাসার বিবরণ প্রস্তুত করবে। এটি ওয়েবসাইট সার্ভারে তথ্য জমা দেয় না। জিজ্ঞাসা পাঠালেই আইনজীবী-মক্কেল সম্পর্ক তৈরি হয় না।',call:'ফোন:',dark:'ডার্ক',light:'লাইট',placeholder:'গোপনীয় বা অত্যন্ত সংবেদনশীল তথ্য দেবেন না।'},
+hi:{title:'कानूनी पूछताछ',subtitle:'बताएँ कि हम आपकी किस प्रकार सहायता कर सकते हैं।',home:'मुखपृष्ठ',enquiry:'पूछताछ',intro:'कृपया नीचे दिया गया फ़ॉर्म भरें। आपके दिए गए संपर्क विवरण के माध्यम से हमारा कार्यालय आपसे संपर्क कर सकता है।',name:'पूरा नाम *',phone:'फ़ोन नंबर *',email:'ईमेल पता',service:'कानूनी पूछताछ का प्रकार *',choose:'कृपया चुनें',message:'अपनी पूछताछ का संक्षिप्त विवरण *',hint:'इस फ़ॉर्म के माध्यम से मूल दस्तावेज़, पासवर्ड, वित्तीय विवरण या अत्यधिक संवेदनशील व्यक्तिगत जानकारी न भेजें।',consent:'मैं सहमत हूँ कि खान लॉ फर्म मेरी पूछताछ का उत्तर देने के लिए इन विवरणों का उपयोग कर सकती है। *',send:'ईमेल से पूछताछ भेजें',notice:'यह फ़ॉर्म आपके ईमेल ऐप में पूछताछ का विवरण तैयार करेगा। यह जानकारी वेबसाइट सर्वर पर जमा नहीं करता। पूछताछ भेजने से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।',call:'कॉल:',dark:'डार्क',light:'लाइट',placeholder:'गोपनीय या अत्यधिक संवेदनशील जानकारी शामिल न करें।'}
+};
+let lang='en';
+function setLang(l){lang=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;if(words[l][k])el.textContent=words[l][k]});document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('active',b.dataset.lang===l));document.getElementById('message').placeholder=words[l].placeholder;themeLabel()}
+function themeLabel(){const dark=document.documentElement.dataset.theme==='dark';document.getElementById('themeBtn').textContent=(dark?'☀ ':'☾ ')+(dark?words[lang].light:words[lang].dark)}
+function toggleTheme(){const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('khan-law-theme',next)}catch(e){}themeLabel()}
+try{const saved=localStorage.getItem('khan-law-theme');if(saved==='dark')document.documentElement.dataset.theme='dark'}catch(e){}themeLabel();
+document.getElementById('enquiryForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=new FormData(e.target);
+  const name=(f.get('name')||'').trim();
+  const phone=(f.get('phone')||'').trim();
+  const email=(f.get('email')||'').trim()||'Not provided';
+  const service=(f.get('service')||'').trim();
+  const message=(f.get('message')||'').trim();
+  const submitted=new Date().toLocaleString();
+  const subject='New Legal Enquiry | '+name+' | '+service;
+  const body=[
+    'KHAN LAW FIRM',
+    'ADVOCATES & LEGAL CONSULTANTS',
+    '========================================',
+    'NEW WEBSITE ENQUIRY',
+    '========================================',
+    '',
+    'CLIENT DETAILS',
+    '----------------------------------------',
+    'Full name       : '+name,
+    'Phone number    : '+phone,
+    'Email address   : '+email,
+    '',
+    'LEGAL ENQUIRY',
+    '----------------------------------------',
+    'Matter category : '+service,
+    '',
+    'DESCRIPTION OF THE MATTER',
+    '----------------------------------------',
+    message,
+    '',
+    '----------------------------------------',
+    'CONSENT',
+    'The client has confirmed consent for Khan Law Firm to use the',
+    'provided details to respond to this enquiry.',
+    '',
+    'Submitted on: '+submitted,
+    '',
+    'Please contact the client using the details provided above.',
+    '',
+    'Regards,',
+    name,
+    'Phone: '+phone,
+    'Email: '+email,
+    '',
+    'Note: This is an enquiry only and does not by itself create an',
+    'advocate-client relationship.'
+  ].join('\n');
+  window.location.href='mailto:official.khanlawfirm@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+</script></body></html>
